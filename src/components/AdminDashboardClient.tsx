@@ -63,8 +63,7 @@ export function AdminDashboardClient() {
   const [mHinglish, setMHinglish] = useState("");
   const [mEnglish, setMEnglish] = useState("");
   const [mTip, setMTip] = useState("");
-  const [mPartsText, setMPartsText] = useState("1:H:Ha:Highly
-3:Li:Li:Likely");
+  const [mPartsText, setMPartsText] = useState("1:H:Ha:Highly\n3:Li:Li:Likely");
 
   const flash = (msg: string) => {
     setToast(msg);
